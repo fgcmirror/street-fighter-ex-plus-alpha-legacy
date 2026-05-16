@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "entries": {
+    "Image4.gif": {
+      "first": "2026-05-16T08:03:03Z",
+      "last": "2026-05-16T08:03:03Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "board/board00/index.html": {
+      "first": "2026-05-16T08:08:04Z",
+      "last": "2026-05-16T08:08:04Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "board/board01/index.html": {
+      "first": "2026-05-16T08:11:15Z",
+      "last": "2026-05-16T08:11:15Z",
+      "n_attempts": 1,
+      "last_status": "transient",
+      "kind": "fill"
+    },
+    "board/board02/index.html": {
+      "first": "2026-05-16T08:11:37Z",
+      "last": "2026-05-16T08:11:37Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "board/main.html": {
+      "first": "2026-05-16T08:11:49Z",
+      "last": "2026-05-16T08:11:49Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "card/clow_a01.jpg": {
+      "first": "2026-05-16T08:12:17Z",
+      "last": "2026-05-16T08:12:17Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "card/clow_a02.jpg": {
+      "first": "2026-05-16T08:13:12Z",
+      "last": "2026-05-16T08:13:12Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "ex3_i_map.html": {
+      "first": "2026-05-16T08:01:35Z",
+      "last": "2026-05-16T08:01:35Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "gif/cyan.gif": {
+      "first": "2026-05-16T08:04:42Z",
+      "last": "2026-05-16T08:04:42Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/eh_02_04.jpg": {
+      "first": "2026-05-16T08:05:04Z",
+      "last": "2026-05-16T08:05:04Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/eh_02_08.jpg": {
+      "first": "2026-05-16T08:06:01Z",
+      "last": "2026-05-16T08:06:01Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2_c_dh1.gif": {
+      "first": "2026-05-16T08:07:33Z",
+      "last": "2026-05-16T08:07:33Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2_c_dh2.jpg": {
+      "first": "2026-05-16T08:07:50Z",
+      "last": "2026-05-16T08:07:50Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    }
+  }
+}

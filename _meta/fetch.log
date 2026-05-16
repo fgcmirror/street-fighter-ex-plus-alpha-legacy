@@ -1,0 +1,86 @@
+--2026-05-16 04:57:27--  https://web.archive.org/web/20001012151010id_/http://www.arika.co.jp/prod/sfex04.html
+Resolving web.archive.org (web.archive.org)... 207.241.237.3
+Connecting to web.archive.org (web.archive.org)|207.241.237.3|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex-plus-alpha-legacy/.cache/wget/web.archive.org/web/20001012151010id_/http:/www.arika.co.jp/prod/sfex04.html’
+
+     0K ....                                                    333M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-05-16 04:57:28 (333 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex-plus-alpha-legacy/.cache/wget/web.archive.org/web/20001012151010id_/http:/www.arika.co.jp/prod/sfex04.html’ saved [4545]
+
+--2026-05-16 04:57:29--  https://web.archive.org/web/20001012151010id_/http://www.arika.co.jp/gif/sakurabg.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20000926222150id_/http://www.arika.co.jp/gif/sakurabg.gif [following]
+--2026-05-16 04:57:29--  https://web.archive.org/web/20000926222150id_/http://www.arika.co.jp/gif/sakurabg.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 7227 (7.1K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex-plus-alpha-legacy/.cache/wget/web.archive.org/web/20001012151010id_/http:/www.arika.co.jp/gif/sakurabg.gif’
+
+     0K .......                                               100% 1.35G=0s
+
+2026-05-16 04:57:30 (1.35 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex-plus-alpha-legacy/.cache/wget/web.archive.org/web/20001012151010id_/http:/www.arika.co.jp/gif/sakurabg.gif’ saved [7227/7227]
+
+--2026-05-16 04:57:30--  https://web.archive.org/web/20001012151010id_/http://www.arika.co.jp/gif/ex_alogo.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20000927091028id_/http://www.arika.co.jp/gif/ex_alogo.gif [following]
+--2026-05-16 04:57:31--  https://web.archive.org/web/20000927091028id_/http://www.arika.co.jp/gif/ex_alogo.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 16980 (17K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex-plus-alpha-legacy/.cache/wget/web.archive.org/web/20001012151010id_/http:/www.arika.co.jp/gif/ex_alogo.gif’
+
+     0K .......... ......                                     100% 82.6M=0s
+
+2026-05-16 04:57:32 (82.6 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex-plus-alpha-legacy/.cache/wget/web.archive.org/web/20001012151010id_/http:/www.arika.co.jp/gif/ex_alogo.gif’ saved [16980/16980]
+
+--2026-05-16 04:57:33--  https://web.archive.org/web/20001012151010id_/http://www.arika.co.jp/gif/exa_saku.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20000909140320id_/http://www.arika.co.jp/gif/exa_saku.gif [following]
+--2026-05-16 04:57:33--  https://web.archive.org/web/20000909140320id_/http://www.arika.co.jp/gif/exa_saku.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 10354 (10K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex-plus-alpha-legacy/.cache/wget/web.archive.org/web/20001012151010id_/http:/www.arika.co.jp/gif/exa_saku.gif’
+
+     0K ..........                                            100% 3.21G=0s
+
+2026-05-16 04:57:34 (3.21 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex-plus-alpha-legacy/.cache/wget/web.archive.org/web/20001012151010id_/http:/www.arika.co.jp/gif/exa_saku.gif’ saved [10354/10354]
+
+--2026-05-16 04:57:34--  https://web.archive.org/web/20001012151010id_/http://www.arika.co.jp/gif/exa_dhal.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20000910053038id_/http://www.arika.co.jp/gif/exa_dhal.gif [following]
+--2026-05-16 04:57:35--  https://web.archive.org/web/20000910053038id_/http://www.arika.co.jp/gif/exa_dhal.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 10607 (10K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex-plus-alpha-legacy/.cache/wget/web.archive.org/web/20001012151010id_/http:/www.arika.co.jp/gif/exa_dhal.gif’
+
+     0K ..........                                            100% 1.65G=0s
+
+2026-05-16 04:57:36 (1.65 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex-plus-alpha-legacy/.cache/wget/web.archive.org/web/20001012151010id_/http:/www.arika.co.jp/gif/exa_dhal.gif’ saved [10607/10607]
+
+--2026-05-16 04:57:36--  https://web.archive.org/web/20001012151010id_/http://www.arika.co.jp/prod/index.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20001011153922id_/http://www.arika.co.jp/prod/index.html [following]
+--2026-05-16 04:57:37--  https://web.archive.org/web/20001011153922id_/http://www.arika.co.jp/prod/index.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex-plus-alpha-legacy/.cache/wget/web.archive.org/web/20001012151010id_/http:/www.arika.co.jp/prod/index.html’
+
+     0K ...                                                     811M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-05-16 04:57:44 (811 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex-plus-alpha-legacy/.cache/wget/web.archive.org/web/20001012151010id_/http:/www.arika.co.jp/prod/index.html’ saved [3401]
+
+FINISHED --2026-05-16 04:57:44--
+Total wall clock time: 17s
+Downloaded: 6 files, 52K in 0s (223 MB/s)
