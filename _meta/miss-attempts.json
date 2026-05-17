@@ -1,96 +1,852 @@
 {
   "version": 1,
   "entries": {
-    "Image4.gif": {
-      "first": "2026-05-16T08:03:03Z",
-      "last": "2026-05-16T08:03:03Z",
-      "n_attempts": 1,
-      "last_status": "miss",
-      "kind": "outscope"
-    },
     "board/board00/index.html": {
-      "first": "2026-05-16T08:08:04Z",
-      "last": "2026-05-16T08:08:04Z",
+      "first": "2026-05-16T23:25:57Z",
+      "last": "2026-05-16T23:25:57Z",
       "n_attempts": 1,
       "last_status": "miss",
       "kind": "fill"
     },
     "board/board01/index.html": {
-      "first": "2026-05-16T08:11:15Z",
-      "last": "2026-05-16T08:11:15Z",
+      "first": "2026-05-16T23:26:12Z",
+      "last": "2026-05-16T23:26:12Z",
       "n_attempts": 1,
-      "last_status": "transient",
+      "last_status": "miss",
       "kind": "fill"
     },
     "board/board02/index.html": {
-      "first": "2026-05-16T08:11:37Z",
-      "last": "2026-05-16T08:11:37Z",
+      "first": "2026-05-16T23:26:14Z",
+      "last": "2026-05-16T23:26:14Z",
       "n_attempts": 1,
       "last_status": "miss",
       "kind": "fill"
     },
     "board/main.html": {
-      "first": "2026-05-16T08:11:49Z",
-      "last": "2026-05-16T08:11:49Z",
+      "first": "2026-05-16T23:26:17Z",
+      "last": "2026-05-16T23:26:17Z",
       "n_attempts": 1,
       "last_status": "miss",
       "kind": "fill"
     },
     "card/clow_a01.jpg": {
-      "first": "2026-05-16T08:12:17Z",
-      "last": "2026-05-16T08:12:17Z",
+      "first": "2026-05-16T23:26:18Z",
+      "last": "2026-05-16T23:26:18Z",
       "n_attempts": 1,
       "last_status": "miss",
       "kind": "fill"
     },
     "card/clow_a02.jpg": {
-      "first": "2026-05-16T08:13:12Z",
-      "last": "2026-05-16T08:13:12Z",
+      "first": "2026-05-16T23:26:19Z",
+      "last": "2026-05-16T23:26:19Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "card/clow_a03.jpg": {
+      "first": "2026-05-16T23:26:41Z",
+      "last": "2026-05-16T23:26:41Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "card/clow_a05.jpg": {
+      "first": "2026-05-16T23:26:57Z",
+      "last": "2026-05-16T23:26:57Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "card/clow_a06.jpg": {
+      "first": "2026-05-16T23:27:30Z",
+      "last": "2026-05-16T23:27:30Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "card/clow_a08.jpg": {
+      "first": "2026-05-16T23:28:15Z",
+      "last": "2026-05-16T23:28:15Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "card/clow_a09.jpg": {
+      "first": "2026-05-16T23:29:34Z",
+      "last": "2026-05-16T23:29:34Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "card/clow_a10.jpg": {
+      "first": "2026-05-16T23:30:55Z",
+      "last": "2026-05-16T23:30:55Z",
+      "n_attempts": 1,
+      "last_status": "transient",
+      "kind": "fill"
+    },
+    "card/clow_a11.jpg": {
+      "first": "2026-05-16T23:33:11Z",
+      "last": "2026-05-16T23:33:11Z",
+      "n_attempts": 1,
+      "last_status": "transient",
+      "kind": "fill"
+    },
+    "card/clow_a12.jpg": {
+      "first": "2026-05-16T23:34:07Z",
+      "last": "2026-05-16T23:34:07Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "card/clow_a13.jpg": {
+      "first": "2026-05-16T23:34:49Z",
+      "last": "2026-05-16T23:34:49Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "card/clow_a14.jpg": {
+      "first": "2026-05-16T23:36:26Z",
+      "last": "2026-05-16T23:36:26Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "card/clow_a15.jpg": {
+      "first": "2026-05-16T23:37:29Z",
+      "last": "2026-05-16T23:37:29Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "card/clow_s_2.jpg": {
+      "first": "2026-05-16T23:41:58Z",
+      "last": "2026-05-16T23:41:58Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "card/clow_s_4.jpg": {
+      "first": "2026-05-16T23:42:13Z",
+      "last": "2026-05-16T23:42:13Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "company/company_jp.html": {
+      "first": "2026-05-16T23:42:38Z",
+      "last": "2026-05-16T23:42:38Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "dep/dep00.html": {
+      "first": "2026-05-16T23:37:46Z",
+      "last": "2026-05-16T23:37:46Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "dep/dep01.html": {
+      "first": "2026-05-16T23:38:22Z",
+      "last": "2026-05-16T23:38:22Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "dep/main.html": {
+      "first": "2026-05-16T23:38:34Z",
+      "last": "2026-05-16T23:38:34Z",
       "n_attempts": 1,
       "last_status": "miss",
       "kind": "fill"
     },
     "ex3_i_map.html": {
-      "first": "2026-05-16T08:01:35Z",
-      "last": "2026-05-16T08:01:35Z",
+      "first": "2026-05-16T23:38:36Z",
+      "last": "2026-05-16T23:38:36Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "flexslider.css": {
+      "first": "2026-05-16T23:44:49Z",
+      "last": "2026-05-16T23:44:49Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "game/game_jp.html": {
+      "first": "2026-05-16T23:44:57Z",
+      "last": "2026-05-16T23:44:57Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "game/related_jp.html": {
+      "first": "2026-05-16T23:45:30Z",
+      "last": "2026-05-16T23:45:30Z",
       "n_attempts": 1,
       "last_status": "miss",
       "kind": "fill"
     },
     "gif/cyan.gif": {
-      "first": "2026-05-16T08:04:42Z",
-      "last": "2026-05-16T08:04:42Z",
+      "first": "2026-05-16T23:51:56Z",
+      "last": "2026-05-16T23:51:56Z",
       "n_attempts": 1,
       "last_status": "miss",
       "kind": "outscope"
     },
     "gif/eh_02_04.jpg": {
-      "first": "2026-05-16T08:05:04Z",
-      "last": "2026-05-16T08:05:04Z",
+      "first": "2026-05-16T23:52:22Z",
+      "last": "2026-05-16T23:52:22Z",
       "n_attempts": 1,
       "last_status": "miss",
       "kind": "outscope"
     },
     "gif/eh_02_08.jpg": {
-      "first": "2026-05-16T08:06:01Z",
-      "last": "2026-05-16T08:06:01Z",
+      "first": "2026-05-16T23:52:47Z",
+      "last": "2026-05-16T23:52:47Z",
       "n_attempts": 1,
       "last_status": "miss",
       "kind": "outscope"
     },
     "gif/ex2_c_dh1.gif": {
-      "first": "2026-05-16T08:07:33Z",
-      "last": "2026-05-16T08:07:33Z",
+      "first": "2026-05-16T23:53:05Z",
+      "last": "2026-05-16T23:53:05Z",
       "n_attempts": 1,
       "last_status": "miss",
       "kind": "outscope"
     },
     "gif/ex2_c_dh2.jpg": {
-      "first": "2026-05-16T08:07:50Z",
-      "last": "2026-05-16T08:07:50Z",
+      "first": "2026-05-16T23:53:11Z",
+      "last": "2026-05-16T23:53:11Z",
       "n_attempts": 1,
       "last_status": "miss",
       "kind": "outscope"
+    },
+    "gif/ex2_c_gr1.jpg": {
+      "first": "2026-05-16T23:53:16Z",
+      "last": "2026-05-16T23:53:16Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2_c_ho1.gif": {
+      "first": "2026-05-16T23:53:31Z",
+      "last": "2026-05-16T23:53:31Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2_c_ho2.jpg": {
+      "first": "2026-05-16T23:54:01Z",
+      "last": "2026-05-16T23:54:01Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2_c_ho3.jpg": {
+      "first": "2026-05-16T23:54:19Z",
+      "last": "2026-05-16T23:54:19Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2_c_sh1.gif": {
+      "first": "2026-05-16T23:54:54Z",
+      "last": "2026-05-16T23:54:54Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2_dark.gif": {
+      "first": "2026-05-16T23:55:23Z",
+      "last": "2026-05-16T23:55:23Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2_n_gu.gif": {
+      "first": "2026-05-16T23:55:55Z",
+      "last": "2026-05-16T23:55:55Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2_n_ja.gif": {
+      "first": "2026-05-16T23:57:04Z",
+      "last": "2026-05-16T23:57:04Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2ch120.mov": {
+      "first": "2026-05-16T23:57:48Z",
+      "last": "2026-05-16T23:57:48Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2ev01_2.gif": {
+      "first": "2026-05-16T23:59:19Z",
+      "last": "2026-05-16T23:59:19Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2ex01.gif": {
+      "first": "2026-05-17T00:00:33Z",
+      "last": "2026-05-17T00:00:33Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2ex02.gif": {
+      "first": "2026-05-17T00:01:06Z",
+      "last": "2026-05-17T00:01:06Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2ex03.gif": {
+      "first": "2026-05-17T00:01:19Z",
+      "last": "2026-05-17T00:01:19Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2ex04.gif": {
+      "first": "2026-05-17T00:02:07Z",
+      "last": "2026-05-17T00:02:07Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2ex05.gif": {
+      "first": "2026-05-17T00:02:18Z",
+      "last": "2026-05-17T00:02:18Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2ex06.gif": {
+      "first": "2026-05-17T00:02:33Z",
+      "last": "2026-05-17T00:02:33Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2ex07.gif": {
+      "first": "2026-05-17T00:02:40Z",
+      "last": "2026-05-17T00:02:40Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2ex08.gif": {
+      "first": "2026-05-17T00:02:52Z",
+      "last": "2026-05-17T00:02:52Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2ex09.gif": {
+      "first": "2026-05-17T00:03:50Z",
+      "last": "2026-05-17T00:03:50Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2exs01.gif": {
+      "first": "2026-05-17T00:04:16Z",
+      "last": "2026-05-17T00:04:16Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2exs02.gif": {
+      "first": "2026-05-17T00:04:34Z",
+      "last": "2026-05-17T00:04:34Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2exs03.gif": {
+      "first": "2026-05-17T00:06:22Z",
+      "last": "2026-05-17T00:06:22Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2hkt.mov": {
+      "first": "2026-05-17T00:06:51Z",
+      "last": "2026-05-17T00:06:51Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2op120.mov": {
+      "first": "2026-05-17T00:08:26Z",
+      "last": "2026-05-17T00:08:26Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2op160.mov": {
+      "first": "2026-05-17T00:08:54Z",
+      "last": "2026-05-17T00:08:54Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2p_blk01.gif": {
+      "first": "2026-05-17T00:09:15Z",
+      "last": "2026-05-17T00:09:15Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2p_chn.jpg": {
+      "first": "2026-05-17T00:10:13Z",
+      "last": "2026-05-17T00:10:13Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2p_chn01.gif": {
+      "first": "2026-05-17T00:11:39Z",
+      "last": "2026-05-17T00:11:39Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2p_chu.gif": {
+      "first": "2026-05-17T00:12:29Z",
+      "last": "2026-05-17T00:12:29Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2p_doc.gif": {
+      "first": "2026-05-17T00:12:49Z",
+      "last": "2026-05-17T00:12:49Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2p_doc.jpg": {
+      "first": "2026-05-17T00:12:59Z",
+      "last": "2026-05-17T00:12:59Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2p_gai.gif": {
+      "first": "2026-05-17T00:13:41Z",
+      "last": "2026-05-17T00:13:41Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2p_grd.gif": {
+      "first": "2026-05-17T00:14:18Z",
+      "last": "2026-05-17T00:14:18Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2p_hkt.gif": {
+      "first": "2026-05-17T00:14:33Z",
+      "last": "2026-05-17T00:14:33Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2p_jck.jpg": {
+      "first": "2026-05-17T00:15:20Z",
+      "last": "2026-05-17T00:15:20Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2p_kir.gif": {
+      "first": "2026-05-17T00:15:36Z",
+      "last": "2026-05-17T00:15:36Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2p_nns.gif": {
+      "first": "2026-05-17T00:16:13Z",
+      "last": "2026-05-17T00:16:13Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "gif/ex2p_ros.gif": {
+      "first": "2026-05-17T00:16:42Z",
+      "last": "2026-05-17T00:16:42Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "goods/goods_jp.html": {
+      "first": "2026-05-16T23:46:27Z",
+      "last": "2026-05-16T23:46:27Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "index_en.html": {
+      "first": "2026-05-16T23:46:39Z",
+      "last": "2026-05-16T23:46:39Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "js/jquery.flexslider.js": {
+      "first": "2026-05-16T23:46:51Z",
+      "last": "2026-05-16T23:46:51Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "js/jquery.js": {
+      "first": "2026-05-16T23:48:59Z",
+      "last": "2026-05-16T23:48:59Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "js/jquery.smoothscroll.js": {
+      "first": "2026-05-16T23:49:59Z",
+      "last": "2026-05-16T23:49:59Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "js/lightbox.js": {
+      "first": "2026-05-16T23:51:31Z",
+      "last": "2026-05-16T23:51:31Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "js/script.js": {
+      "first": "2026-05-17T00:17:19Z",
+      "last": "2026-05-17T00:17:19Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "lightbox.css": {
+      "first": "2026-05-17T00:17:38Z",
+      "last": "2026-05-17T00:17:38Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "main.css": {
+      "first": "2026-05-17T00:17:53Z",
+      "last": "2026-05-17T00:17:53Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/chara_knitty.png": {
+      "first": "2026-05-17T00:18:44Z",
+      "last": "2026-05-17T00:18:44Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/img_jp_top0.jpg": {
+      "first": "2026-05-17T00:19:08Z",
+      "last": "2026-05-17T00:19:08Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/img_jp_top2.jpg": {
+      "first": "2026-05-17T00:19:16Z",
+      "last": "2026-05-17T00:19:16Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/img_jp_top3.jpg": {
+      "first": "2026-05-17T00:19:37Z",
+      "last": "2026-05-17T00:19:37Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/img_jp_top4.jpg": {
+      "first": "2026-05-17T00:21:25Z",
+      "last": "2026-05-17T00:21:25Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/img_jp_top5.jpg": {
+      "first": "2026-05-17T00:22:50Z",
+      "last": "2026-05-17T00:22:50Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/img_jp_top6.jpg": {
+      "first": "2026-05-17T00:23:20Z",
+      "last": "2026-05-17T00:23:20Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/img_week1.gif": {
+      "first": "2026-05-17T00:24:06Z",
+      "last": "2026-05-17T00:24:06Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/img_week2.gif": {
+      "first": "2026-05-17T00:24:31Z",
+      "last": "2026-05-17T00:24:31Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/img_week3.gif": {
+      "first": "2026-05-17T00:24:51Z",
+      "last": "2026-05-17T00:24:51Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/img_week4.gif": {
+      "first": "2026-05-17T00:26:20Z",
+      "last": "2026-05-17T00:26:20Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/img_week5.gif": {
+      "first": "2026-05-17T00:27:43Z",
+      "last": "2026-05-17T00:27:43Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/img_week6.gif": {
+      "first": "2026-05-17T00:28:13Z",
+      "last": "2026-05-17T00:28:13Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/img_week7.gif": {
+      "first": "2026-05-17T00:28:35Z",
+      "last": "2026-05-17T00:28:35Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/logo_arika.png": {
+      "first": "2026-05-17T00:28:43Z",
+      "last": "2026-05-17T00:28:43Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/pickup_img/pickup_calendar.jpg": {
+      "first": "2026-05-17T00:28:53Z",
+      "last": "2026-05-17T00:28:53Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/pickup_img/pickup_fexl-alpha.jpg": {
+      "first": "2026-05-17T00:30:12Z",
+      "last": "2026-05-17T00:30:12Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/pickup_img/pickup_fexl_cd.jpg": {
+      "first": "2026-05-17T00:30:31Z",
+      "last": "2026-05-17T00:30:31Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/pickup_img/pickup_fexlad.jpg": {
+      "first": "2026-05-17T00:31:55Z",
+      "last": "2026-05-17T00:31:55Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/pickup_img/pickup_goods.jpg": {
+      "first": "2026-05-17T00:32:25Z",
+      "last": "2026-05-17T00:32:25Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/pickup_img/pickup_interview.jpg": {
+      "first": "2026-05-17T00:33:08Z",
+      "last": "2026-05-17T00:33:08Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/pickup_img/pickup_line_jp.jpg": {
+      "first": "2026-05-17T00:33:17Z",
+      "last": "2026-05-17T00:33:17Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/pickup_img/pickup_material.jpg": {
+      "first": "2026-05-17T00:33:31Z",
+      "last": "2026-05-17T00:33:31Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/pickup_img/pickup_news.jpg": {
+      "first": "2026-05-17T00:33:38Z",
+      "last": "2026-05-17T00:33:38Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/pickup_img/pickup_recruit.jpg": {
+      "first": "2026-05-17T00:34:03Z",
+      "last": "2026-05-17T00:34:03Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/pickup_img/pickup_shop.jpg": {
+      "first": "2026-05-17T00:34:27Z",
+      "last": "2026-05-17T00:34:27Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "material/pickup_img/pickup_tekuteku.jpg": {
+      "first": "2026-05-17T00:35:39Z",
+      "last": "2026-05-17T00:35:39Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "menu.html": {
+      "first": "2026-05-16T23:40:41Z",
+      "last": "2026-05-16T23:40:41Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "news/news_jp.html": {
+      "first": "2026-05-17T00:35:57Z",
+      "last": "2026-05-17T00:35:57Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "news/press-release/arika-release_20211025.pdf": {
+      "first": "2026-05-17T00:36:18Z",
+      "last": "2026-05-17T00:36:18Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "news/press-release/arika-release_20211217.pdf": {
+      "first": "2026-05-17T00:36:22Z",
+      "last": "2026-05-17T00:36:22Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "news/press-release/arika-release_20230206.pdf": {
+      "first": "2026-05-17T00:36:31Z",
+      "last": "2026-05-17T00:36:31Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "news/press-release/arika-release_20240220.pdf": {
+      "first": "2026-05-17T00:36:38Z",
+      "last": "2026-05-17T00:36:38Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "news/press-release/arika-release_20240312.pdf": {
+      "first": "2026-05-17T00:37:07Z",
+      "last": "2026-05-17T00:37:07Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "news/press-release/arika-release_20240423.pdf": {
+      "first": "2026-05-17T00:37:34Z",
+      "last": "2026-05-17T00:37:34Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "notice/notice_jp.html": {
+      "first": "2026-05-17T00:38:55Z",
+      "last": "2026-05-17T00:38:55Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "product/fexl_hp/jp/fexl_jp.html": {
+      "first": "2026-05-17T00:40:26Z",
+      "last": "2026-05-17T00:40:26Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "product/pitapat/index.html": {
+      "first": "2026-05-17T00:40:51Z",
+      "last": "2026-05-17T00:40:51Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "recruit/recruit_jp.html": {
+      "first": "2026-05-17T00:42:06Z",
+      "last": "2026-05-17T00:42:06Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "special/sp_interview/interview_jp.html": {
+      "first": "2026-05-17T00:42:33Z",
+      "last": "2026-05-17T00:42:33Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "special/sp_material/material_jp.html": {
+      "first": "2026-05-17T00:42:42Z",
+      "last": "2026-05-17T00:42:42Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "special/sp_wallpaper/wallpaper_jp.html": {
+      "first": "2026-05-17T00:44:12Z",
+      "last": "2026-05-17T00:44:12Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
     }
   }
 }
